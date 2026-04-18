@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="colorBtn">Change the Box Color</button>
+    <div id="colorBox" style="width: 100px; height: 100px; background: grey;"></div>
+</body>
+<script>
+const button = document.querySelector('#colorBtn');
+const box = document.querySelector('#colorBox');
+
+function changeColor() {
+  box.style.backgroundColor = 'teal';
+  console.log("The box is now teal!");
+}
+
+button.addEventListener('click', changeColor);
+</script>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="colorBtn">Change the Box Color</button>
+    <div id="colorBox" style="width: 100px; height: 100px; background: grey;"></div>
+</body>
+<script>
+const button = document.querySelector('#colorBtn');
+const box = document.querySelector('#colorBox');
+
+function changeColor() {
+  box.style.backgroundColor = 'teal';
+  console.log("The box is now teal!");
+}
+
+button.addEventListener('click', changeColor);
+</script>
+</html>
+
+Manisekhar Yarramsetti
+1:00 PM
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body {
+    font-family: Arial;
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+}
+
+li {
+    list-style: none;
+    margin: 10px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+</style>
+<body>
+
+    <h1>Task Manager</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter task...">
+    <button onclick="addTask()">Add</button>
+
+    <br><br>
+
+    <input type="text" id="searchInput" placeholder="Search task..." onkeyup="searchTask()">
+
+    <br><br>
+
+    <button onclick="filterTasks('all')">All</button>
+    <button onclick="filterTasks('completed')">Completed</button>
+    <button onclick="filterTasks('pending')">Pending</button>
+
+    <ul id="taskList"></ul>
+
+    <script src="project.js" defer></script>
+</body>
+</html>
